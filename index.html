@@ -1,0 +1,370 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wamaitha Virtual Cybers</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#0b1f3a;
+color:white;
+padding:15px 30px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1200px;
+margin:auto;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#ffd700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(rgba(11,31,58,.8),rgba(11,31,58,.8)),
+url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+margin:5px;
+background:#ffd700;
+color:#000;
+text-decoration:none;
+font-weight:bold;
+border-radius:6px;
+}
+
+.section{
+padding:70px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+color:#0b1f3a;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.price{
+font-size:22px;
+font-weight:bold;
+color:#0b1f3a;
+margin-top:10px;
+}
+
+.about{
+background:white;
+text-align:center;
+}
+
+.testimonials{
+background:#eef2f7;
+}
+
+.testimonial{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.contact{
+background:white;
+text-align:center;
+}
+
+footer{
+background:#0b1f3a;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+@media(max-width:768px){
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:2rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">🖥 WVC</div>
+
+<ul>
+<li><a href="#services">Services</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+
+<h1>Wamaitha Virtual Cybers</h1>
+
+<p>
+Your Trusted Online Cyber Café in Kenya
+</p>
+
+<p>
+✓ CV Writing & Editing<br>
+✓ KRA Services<br>
+✓ eCitizen Assistance<br>
+✓ HELB Support<br>
+✓ Document Typing
+</p>
+
+<a href="#pricing" class="btn">View Prices</a>
+
+<a href="https://wa.me/254790748466" class="btn">
+WhatsApp Us
+</a>
+
+</section>
+
+<section class="section" id="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>CV Writing</h3>
+<p>Professional CV creation and editing.</p>
+</div>
+
+<div class="card">
+<h3>KRA Services</h3>
+<p>PIN registration, returns and support.</p>
+</div>
+
+<div class="card">
+<h3>eCitizen Services</h3>
+<p>Government applications and support.</p>
+</div>
+
+<div class="card">
+<h3>Document Typing</h3>
+<p>Fast and accurate typing services.</p>
+</div>
+
+<div class="card">
+<h3>HELB Assistance</h3>
+<p>Student funding application support.</p>
+</div>
+
+<div class="card">
+<h3>Passport Photo Editing</h3>
+<p>Digital passport photo preparation.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="pricing">
+
+<h2>Service Pricing</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>CV Writing</h3>
+<div class="price">KSh 500</div>
+</div>
+
+<div class="card">
+<h3>KRA Services</h3>
+<div class="price">KSh 300</div>
+</div>
+
+<div class="card">
+<h3>eCitizen Assistance</h3>
+<div class="price">KSh 300</div>
+</div>
+
+<div class="card">
+<h3>HELB Applications</h3>
+<div class="price">KSh 500</div>
+</div>
+
+<div class="card">
+<h3>Document Typing</h3>
+<div class="price">KSh 100/page</div>
+</div>
+
+<div class="card">
+<h3>Passport Photos</h3>
+<div class="price">KSh 200</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section about" id="about">
+
+<h2>About Wamaitha Virtual Cybers</h2>
+
+<p>
+We provide affordable, reliable and secure online cyber services
+to clients across Kenya. Our goal is to help individuals,
+students and businesses complete important digital services
+quickly and professionally.
+</p>
+
+</section>
+
+<section class="section testimonials">
+
+<h2>Customer Reviews</h2>
+
+<div class="cards">
+
+<div class="testimonial">
+★★★★★
+<br><br>
+Very fast service and professional support.
+</div>
+
+<div class="testimonial">
+★★★★★
+<br><br>
+Helped me complete my eCitizen application quickly.
+</div>
+
+<div class="testimonial">
+★★★★★
+<br><br>
+Excellent CV writing service.
+</div>
+
+</div>
+
+</section>
+
+<section class="section contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p><strong>Phone:</strong> 0790748466</p>
+
+<p><strong>Email:</strong> wamaithakyc@gmail.com</p>
+
+<p>Available 7 Days a Week</p>
+
+</section>
+
+<footer>
+
+<h3>Wamaitha Virtual Cybers</h3>
+
+<p>Fast • Reliable • Secure</p>
+
+<p>Serving Clients Across Kenya</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/254790748466"
+target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
+```
